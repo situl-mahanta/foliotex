@@ -1,0 +1,6 @@
+{
+  "name": "FolioTeX",
+  "description": "A responsive drag-and-drop CV maker that generates clean LaTeX code and PDF previews across five open-source templates.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
